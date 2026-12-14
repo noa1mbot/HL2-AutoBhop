@@ -2,7 +2,8 @@
 Auto-bunnyhop allows players to jump easier by holding the Space key.\
 This variant is based on AFH-movement style and allows players to gain speed w/o having to move backwards.
 
-Script goes as a [VSP](https://developer.valvesoftware.com/wiki/Server_plugins) extension, built via third-party frameworks [Metamod:Source](https://developer.valvesoftware.com/wiki/Metamod_(Source)) and SourceMod, and uses their API symbols.
+Script goes as a [VSP](https://developer.valvesoftware.com/wiki/Server_plugins) extension, built via third-party frameworks [Metamod:Source](https://developer.valvesoftware.com/wiki/Metamod_(Source)) and SourceMod, and uses their API symbols.\
+It is not an SDK-mod or injection software.
 
 ## Installation
 1) Double-click `AutoBhop_INSTALL.bat` to automatically install the ABH mod into your game directory.
