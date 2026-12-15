@@ -2,7 +2,7 @@
 Auto-bunnyhop allows players to jump easier by holding the Space key.\
 This variant is based on AFH-movement style and allows players to gain speed w/o having to move backwards.
 
-Script goes as a [VSP](https://developer.valvesoftware.com/wiki/Server_plugins) server plugin, built via third-party frameworks [Metamod:Source](https://developer.valvesoftware.com/wiki/Metamod_(Source)) and SourceMod, and uses their API symbols. It is not an SDK-mod or injection software.
+Script goes as a [VSP](https://developer.valvesoftware.com/wiki/Server_plugins) server plugin, built via third-party frameworks [Metamod:Source](https://developer.valvesoftware.com/wiki/Metamod_(Source)) and SourceMod, and uses their API symbols. It is not an SDK-mod or injection software!
 
 ### [ ⏩ Download ABH.zip (Latest)](https://github.com/noa1mbot/HL2-AutoBhop/releases/download/v1.0.4/ABH.7z)
 
