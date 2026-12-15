@@ -4,7 +4,7 @@ This variant is based on AFH-movement style and allows players to gain speed w/o
 
 Script goes as a [VSP](https://developer.valvesoftware.com/wiki/Server_plugins) server plugin, built via third-party frameworks [Metamod:Source](https://developer.valvesoftware.com/wiki/Metamod_(Source)) and SourceMod, and uses their API symbols. It is not an SDK-mod or injection software.
 
-### [➡️ Download ABH.zip (Latest)](https://github.com/noa1mbot/HL2-AutoBhop/releases/download/v1.0.4/ABH.7z)
+### [ ⏩ Download ABH.zip (Latest)](https://github.com/noa1mbot/HL2-AutoBhop/releases/download/v1.0.4/ABH.7z)
 
 ## Installation
 1) Double-click `AutoBhop_INSTALL.bat` to automatically install the ABH mod into your game directory.
@@ -36,5 +36,5 @@ Use in console `st_bhop 0` to disable auto-bunnyhop.
 Note that `AutoBhop_DELETE.bat` removes only the Metamod:Source loader plugin.
 If you would like to fully remove ABH mod, so remove manually all folders **addons** from the HL2 episodes (hl2_complete / hl2 / episodic / ep2 / lostcoast).
 
-Also, it's possible that you won't be able to jump after uninstalling the plugin...
+Also, maybe it's possible that you won't be able to jump after uninstalling the plugin...
 In this case, simply re-bind the key: `bind "space" "+jump"`
