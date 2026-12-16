@@ -28,9 +28,9 @@ After installation, you will find the following **addons** folders by these dire
 </details open>
 
 ## ConVars
-Type in the console `st_bhop 0` to disable auto-bunnyhop.
+Manage plugin settings through the console. Type `st_bhop 0` to disable auto-bunnyhop.
 | ConVar | Def. | Description |
-| :--- | --- | --- |
+| --- | --- | --- |
 | **st_bhop** | 1 | Allows player jump automatically while holding jump button. |
 | **st_bhop_allow_walk** | 1 | Makes standing bunnyhop more efficient. This method is based on `+walk` input. |
 | **st_bhop_afh** | 1 | Enable AFH method (Accelerated Forward Hopping). |
