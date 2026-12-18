@@ -34,7 +34,7 @@ After installation, you will find the following **addons** folders by these dire
 </details open>
 
 ## ConVars
-Manage plugin settings through the console. Type `st_bhop 0` to disable auto-bunnyhop.
+Manage plugin settings through the console. Type `st_bhop 0` to disable auto-bunnyhop. Also, to keep your values after game quit, add necessary ones to your `autoexec.cfg` line by line, using this format: `setinfo st_bhop_afh 0`
 | ConVar | Def. | Description |
 | --- | --- | --- |
 | **st_bhop** | 1 | Allows player jump automatically while holding jump button. |
