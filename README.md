@@ -1,4 +1,10 @@
 # HL2-AutoBhop (ABH)
+
+<p align="left">
+  <img src="https://github.com/noa1mbot/HL2-AutoBhop/blob/main/banner.png" alt="AutoBhop Banner" width="67%">
+</p>
+
+
 Auto-bunnyhop allows players to jump easier by holding the Space key.\
 This variant is based on AFH-movement style and allows players to gain speed w/o having to move backwards.
 
