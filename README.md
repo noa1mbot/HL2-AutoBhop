@@ -20,7 +20,7 @@ Script goes as a [Valve Server Plugin](https://developer.valvesoftware.com/wiki/
 2) Double-click `AutoBhop_INSTALL.bat` to automatically mount the ABH mod.
 3) Run the game.
 4) Hold the **Space** key to auto-jump.
-5) Enable/Disable plugin via Workshop menu ([subscription](https://steamcommunity.com/sharedfiles/filedetails/?id=3856576370) is mandatory).
+5) Toggle the plugin ON/OFF via the Workshop menu ([subscription](https://steamcommunity.com/sharedfiles/filedetails/?id=3856576370) still required).
 
 If you don't want to run `AutoBhop_INSTALL.bat` or if the installation fails, you can install the mod manually. Simply copy the Half-Life 2 folder and merge it with the existing folder in your game directory: `X:\SteamLibrary\steamapps\common\Half-Life 2`
 <details>
