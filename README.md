@@ -1,9 +1,10 @@
 # HL2-AutoBhop (ABH)
 
 <p align="left">
-  <img src="https://github.com/noa1mbot/HL2-AutoBhop/blob/main/banner.png" alt="AutoBhop Banner" width="67%">
+  <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3856576370">
+    <img src="https://github.com/noa1mbot/HL2-AutoBhop/blob/main/banner.png" alt="AutoBhop Banner" width="67%">
+  </a>
 </p>
-
 
 Auto-bunnyhop allows players to jump easier by holding the Space key.\
 This variant is based on AFH-movement style and allows players to gain speed w/o having to move backwards.
@@ -19,6 +20,7 @@ Script goes as a [Valve Server Plugin](https://developer.valvesoftware.com/wiki/
 2) Double-click `AutoBhop_INSTALL.bat` to automatically mount the ABH mod.
 3) Run the game.
 4) Hold the **Space** key to auto-jump.
+5) Enable/Disable plugin via Workshop menu ([subscription](https://steamcommunity.com/sharedfiles/filedetails/?id=3856576370) is mandatory).
 
 If you don't want to run `AutoBhop_INSTALL.bat` or if the installation fails, you can install the mod manually. Simply copy the Half-Life 2 folder and merge it with the existing folder in your game directory: `X:\SteamLibrary\steamapps\common\Half-Life 2`
 <details>
